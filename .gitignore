@@ -1,0 +1,46 @@
+# Hardhat files
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+types/
+fhevmTemp/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# GitHub Pages
+.github/workflows/.env
+.github/pages/
+
